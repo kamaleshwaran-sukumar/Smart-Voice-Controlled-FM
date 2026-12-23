@@ -93,7 +93,7 @@ npm run build
 4. Upload to your **ESP32-WROOM-32** and check the Serial Monitor at `115200` baud for the assigned IP address.
 5. In VoiceWave, open the **ESP32 Device** tab, enter `ws://<ESP32_IP>:81`, and click **Connect**.
 
-Detailed instructions and the full command mapping are available in [`esp32_firmware/README.md`](file:///c:/Users/waran/OneDrive/Documents/FMRADIO/esp32_firmware/README.md).
+Detailed instructions and the full command mapping are available in [`esp32_firmware/README.md`](https://github.com/kamaleshwaran-sukumar/ESP32_Firmware).
 
 ---
 
