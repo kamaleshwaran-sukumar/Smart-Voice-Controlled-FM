@@ -1,0 +1,16 @@
+{
+  "name": "voicewave-backend",
+  "version": "1.0.0",
+  "description": "ESP32 + VC-02 Voice-Controlled Online FM Radio Backend REST API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
